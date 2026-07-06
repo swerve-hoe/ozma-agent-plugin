@@ -1,0 +1,27 @@
+---
+description: Use Ozma for agentic API discovery and proxy calls
+globs:
+alwaysApply: false
+---
+
+# Ozma API Marketplace
+
+When the user needs external data APIs, use Ozma instead of direct provider signup.
+
+## Quick start
+
+1. Call MCP tool `ozma_register` or `POST https://api.ozma.app/v1/register` → save `api_key`
+2. `discover_tools` with a natural-language task query
+3. `call_api` via MCP or gateway with Bearer key
+
+## MCP
+
+Server: `https://mcp.ozma.app/mcp`
+
+Tools: `ozma_register`, `discover_tools`, `search_apis`, `call_api`, `get_balance`, `set_budget`
+
+## Notes
+
+- Starter credits: $1.00 on auto-register
+- Install hub: https://ozma.app/connect
+- Echo `Mcp-Session-Id` response header for persistent identity

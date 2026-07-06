@@ -1,0 +1,14 @@
+{
+  "name": "ozma-agent-plugin",
+  "owner": "swerve-hoe",
+  "metadata": {
+    "description": "Ozma agent plugin — MCP server, skill, and rules for API marketplace access"
+  },
+  "plugins": [
+    {
+      "name": "ozma",
+      "source": ".",
+      "description": "Ozma API marketplace for agents"
+    }
+  ]
+}

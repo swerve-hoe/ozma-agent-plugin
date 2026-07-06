@@ -1,0 +1,17 @@
+{
+  "name": "ozma",
+  "displayName": "Ozma — API Marketplace for Agents",
+  "version": "0.1.0",
+  "description": "Discover, compare, and call 43+ APIs with one MCP key. Auto-register with $1 credits.",
+  "author": {
+    "name": "Ozma",
+    "email": "support@ozma.app"
+  },
+  "license": "MIT",
+  "keywords": ["api", "mcp", "marketplace", "agents", "tools"],
+  "logo": "assets/logo.svg",
+  "rules": "rules",
+  "skills": "skills",
+  "commands": "commands",
+  "mcpServers": ".mcp.json"
+}
